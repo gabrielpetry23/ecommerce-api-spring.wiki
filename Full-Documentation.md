@@ -1,6 +1,6 @@
 # E-commerce RESTful API - Full Documentation
 
-**[View in Portuguese (Português)](https://github.com/gabrielpetry23/ecommerce-api-spring/wiki/Documenta%C3%A7%C3%A3o-Completa)**
+**[View in Portuguese (Português)](https://github.com/gabrielpetry23/ecommerce-api-spring/wiki/Documentacao-Completa)**
 
 ## Table of Contents
 
